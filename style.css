@@ -776,31 +776,6 @@ footer {
 }
 
 
-/* Animated ember frame */
-@property --fire-angle { syntax: "<angle>"; initial-value: 0deg; inherits: false; }
-.btn.discord {
-  position: relative;
-  isolation: isolate;
-  border: 2px solid transparent;
-  background: linear-gradient(#240e17,#160c12) padding-box,
-    conic-gradient(from var(--fire-angle), #a11530, #ff5b28, #ffdc83, #ed3522, #780f25, #ff842f, #a11530) border-box;
-  box-shadow: 0 0 12px #ff542966, 0 0 25px #d31e3844;
-  animation: fire-flow 2.4s linear infinite, fire-glow 1.8s ease-in-out infinite alternate;
-}
-.btn.discord:hover { transform: translateY(-2px); filter: brightness(1.2); }
-.btn.discord::before {
-  content: ""; position: absolute; inset: -5px; border-radius: 8px; z-index: -1; pointer-events: none;
-  background: conic-gradient(from var(--fire-angle), #8e142866, #ff5029aa, #ffc366aa, #b8183066, #ff8b37aa, #8e142866);
-  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-  mask-composite: exclude; padding: 5px; filter: blur(3px);
-  animation: fire-flow 2.4s linear infinite;
-}
-@keyframes fire-flow { to { --fire-angle: 360deg; } }
-@keyframes fire-glow { from { box-shadow: 0 0 9px #ff542955,0 0 18px #d31e3833; } to { box-shadow: 0 0 16px #ff762faa,0 0 30px #d31e3855; } }
-.effects-off .btn.discord,.effects-off .btn.discord::before { animation: none; }
-@media (prefers-reduced-motion: reduce) { .btn.discord,.btn.discord::before { animation: none; } }
-
-
 /* Discord button with animated fire sprites */
 .btn.discord {
   position: relative;
@@ -887,3 +862,18 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   .btn.discord .flame { animation: none !important; }
 }
+
+/* Staff directory */
+.staff-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,220px)); gap:16px; margin-top:25px; }
+.staff-card { padding:16px; text-align:center; background:linear-gradient(140deg,#21131a,#120d11); border:1px solid var(--line); border-radius:5px; transition:border-color .2s,transform .2s; }
+.staff-card:hover { border-color:#a13b55; transform:translateY(-3px); }
+.staff-card img { display:block; width:112px; height:112px; object-fit:cover; border-radius:50%; border:2px solid #793044; margin:4px auto 14px; }
+.staff-card h3 { font-size:16px; overflow-wrap:anywhere; margin:8px 0; }
+.staff-role { display:block; font-size:10px; letter-spacing:1.4px; color:#e8788e; }
+.effects-off .btn.discord .flame { animation:none !important; }
+
+
+.staff-link { display:block; }
+.staff-link:hover { color:inherit; }
+.staff-meta { display:block; margin-top:8px; font-size:11px; color:var(--muted); letter-spacing:.4px; }
+.staff-card:hover .staff-meta { color:#efb4c0; }
