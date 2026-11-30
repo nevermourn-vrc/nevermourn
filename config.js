@@ -1,2 +1,3 @@
-// Paste your permanent Discord invite between the quotes, then redeploy.
-window.NEVERMOURN = { discordInvite: "" };
+window.NEVERMOURN = {
+  discordInvite: "https://discord.gg/4BpvXhNAe"
+};
