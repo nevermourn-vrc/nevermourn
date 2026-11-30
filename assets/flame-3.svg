@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="96" viewBox="0 0 64 96">
+<defs><filter id="g"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g filter="url(#g)">
+  <path d="M46 13c2 10 12 16 12 30 0 18-13 32-30 32C13 75 2 64 2 49c0-7 3-15 10-22 4-5 8-10 10-19 7 8 10 14 11 20 4-4 5-9 13-15z" fill="#ff5526" opacity="0.95" transform="translate(1 8) scale(.88 .86)"/>
+  <path d="M46 13c2 10 12 16 12 30 0 18-13 32-30 32C13 75 2 64 2 49c0-7 3-15 10-22 4-5 8-10 10-19 7 8 10 14 11 20 4-4 5-9 13-15z" fill="#ffae35" transform="translate(6 13) scale(.72 .7)"/>
+  <path d="M46 13c2 10 12 16 12 30 0 18-13 32-30 32C13 75 2 64 2 49c0-7 3-15 10-22 4-5 8-10 10-19 7 8 10 14 11 20 4-4 5-9 13-15z" fill="#fff0a0" transform="translate(15 21) scale(.47 .48)"/>
+</g></svg>
